@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Misión: Identidad Digital y Criptografía</title>
+
+<style>
+
+body{
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#ffecd2,#fcb69f,#a1c4fd,#c2e9fb);
+    margin:0;
+    padding:20px;
+    color:#222;
+}
+
+.contenedor{
+    max-width:1100px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#6a1b9a;
+    font-size:42px;
+}
+
+.tarjeta{
+    background:white;
+    border-radius:25px;
+    padding:25px;
+    margin:25px 0;
+    box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}
+
+h2{
+    color:#1565c0;
+}
+
+.destacado{
+    background:#fff176;
+    padding:15px;
+    border-radius:15px;
+    font-size:20px;
+    font-weight:bold;
+    text-align:center;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.caja{
+    background:#e3f2fd;
+    border:3px solid #64b5f6;
+    border-radius:20px;
+    padding:18px;
+    text-align:center;
+    font-size:18px;
+}
+
+.caja:nth-child(2){background:#fce4ec;border-color:#f06292;}
+.caja:nth-child(3){background:#e8f5e9;border-color:#66bb6a;}
+.caja:nth-child(4){background:#fff3e0;border-color:#ffa726;}
+
+textarea,input{
+    width:100%;
+    padding:12px;
+    margin:10px 0 20px 0;
+    border-radius:12px;
+    border:2px solid #90caf9;
+    font-size:16px;
+    box-sizing:border-box;
+}
+
+textarea{
+    min-height:90px;
+    resize:vertical;
+}
+
+button{
+    width:100%;
+    padding:18px;
+    font-size:22px;
+    border:none;
+    border-radius:18px;
+    background:#00c853;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00e676;
+}
+
+.opcion{
+    width:100%;
+    margin:10px 0;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    background:#7e57c2;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.correcto{
+    background:#43a047 !important;
+}
+
+.incorrecto{
+    background:#e53935 !important;
+}
+
+.puntos{
+    position:sticky;
+    top:10px;
+    background:#ffeb3b;
+    border:4px solid #fbc02d;
+    padding:15px;
+    border-radius:20px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    z-index:10;
+}
+
+.frase{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+    margin:20px 0;
+}
+
+.letra{
+    width:42px;
+    height:42px;
+    border-radius:10px;
+    border:3px solid #42a5f5;
+    background:#e3f2fd;
+    text-align:center;
+    line-height:42px;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.espacio{
+    width:25px;
+}
+
+.teclado{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:8px;
+}
+
+.teclado button{
+    width:auto;
+    padding:10px 14px;
+    font-size:18px;
+}
+
+p,li{
+    font-size:18px;
+    line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>🔐 Misión: Identidad Digital</h1>
+
+<div class="puntos">
+⭐ Puntos: <span id="puntos">0</span>
+</div>
+
+<div class="tarjeta">
+
+<h2>🌐 ¿Qué es la identidad digital?</h2>
+
+<p>
+La identidad digital es todo lo que hacemos en Internet:
+fotos, mensajes, vídeos, comentarios, búsquedas y redes sociales.
+</p>
+
+<div class="grid">
+<div class="caja">📸 Fotos</div>
+<div class="caja">💬 Comentarios</div>
+<div class="caja">❤️ Likes</div>
+<div class="caja">🎮 Juegos y apps</div>
+</div>
+
+<div class="destacado">
+Todo lo que haces en Internet deja huella.
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<h2>👣 Huella digital</h2>
+
+<p>
+La huella digital es el rastro que dejamos al usar Internet.
+</p>
+
+<div class="grid">
+<div class="caja">🔎 Búsquedas</div>
+<div class="caja">🛒 Compras</div>
+<div class="caja">📱 Apps</div>
+<div class="caja">📍 Ubicación</div>
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<h2>🔐 Criptografía</h2>
+
+<p>
+La criptografía sirve para proteger información importante.
+</p>
+
+<p>
+El cifrado convierte un mensaje en algo que no se puede entender
+si no tienes la clave correcta.
+</p>
+
+<div class="destacado">
+Mensaje secreto + clave = información protegida
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<h2>🏛️ Cifrado César</h2>
+
+<p>
+Julio César cambiaba cada letra por otra más adelante en el alfabeto.
+</p>
+
+<div class="grid">
+<div class="caja">A → D</div>
+<div class="caja">B → E</div>
+<div class="caja">C → F</div>
+<div class="caja">D → G</div>
+</div>
+
+<p>
+Si usamos desplazamiento 3:
+</p>
+
+<div class="destacado">
+HOLA → KROD
+</div>
+
+</div>
+
+<div class="tarjeta">
+
+<h2>🎮 Juego 1: Preguntas rápidas</h2>
+
+<p id="pregunta"></p>
+
+<button class="opcion" id="op1" onclick="responder(0)"></button>
+<button class="opcion" id="op2" onclick="responder(1)"></button>
+<button class="opcion" id="op3" onclick="responder(2)"></button>
+
+<p id="mensajePregunta"></p>
+
+<button onclick="nuevaPregunta()">Nueva pregunta</button>
+
+</div>
+
+<div class="tarjeta">
+
+<h2>🎮 Juego 2: Adivina la frase</h2>
+
+<p>
+Pulsa letras para descubrir una frase sobre identidad digital.
+</p>
+
+<div class="frase" id="frase"></div>
+
+<div class="teclado" id="teclado"></div>
+
+<p id="mensaje"></p>
+
+<button onclick="nuevaFrase()">Nueva frase</button>
+
+</div>
+
+<div class="tarjeta">
+
+<h2>🔎 Mini investigación</h2>
+
+<p>
+Busca en Internet las respuestas.
+</p>
+
+<label>Nombre del alumno/a:</label>
+<input type="text" id="nombre">
+
+<p>1. Busca qué significa DNI digital.</p>
+<textarea id="p1"></textarea>
+
+<p>2. Busca qué es una firma digital.</p>
+<textarea id="p2"></textarea>
+
+<p>3. Busca un ejemplo real de aplicación que use cifrado.</p>
+<textarea id="p3"></textarea>
+
+<p>4. Busca qué significa “contraseña segura”.</p>
+<textarea id="p4"></textarea>
+
+<button onclick="descargar()">📥 Descargar respuestas</button>
+
+</div>
+
+</div>
+
+<script>
+
+let puntos = 0;
+
+function sumar(cantidad){
+    puntos += cantidad;
+    document.getElementById("puntos").textContent = puntos;
+}
+
+const preguntas = [
+
+{
+texto:"¿Qué es la identidad digital?",
+opciones:[
+"Todo lo que hacemos en Internet",
+"Solo la contraseña",
+"Solo las fotos"
+],
+correcta:0
+},
+
+{
+texto:"¿Qué es la huella digital?",
+opciones:[
+"El rastro que dejamos en Internet",
+"Una cámara",
+"Un antivirus"
+],
+correcta:0
+},
+
+{
+texto:"¿Para qué sirve el cifrado?",
+opciones:[
+"Para proteger información",
+"Para borrar fotos",
+"Para apagar Internet"
+],
+correcta:0
+},
+
+{
+texto:"¿Qué usaba Julio César?",
+opciones:[
+"Un cifrado con letras",
+"WiFi",
+"Redes sociales"
+],
+correcta:0
+},
+
+{
+texto:"¿Qué puede formar parte de tu identidad digital?",
+opciones:[
+"Tus comentarios y fotos",
+"Solo tu nombre",
+"Solo el correo"
+],
+correcta:0
+}
+
+];
+
+let preguntaActual;
+
+function nuevaPregunta(){
+
+preguntaActual = preguntas[Math.floor(Math.random()*preguntas.length)];
+
+document.getElementById("pregunta").textContent = preguntaActual.texto;
+
+document.getElementById("op1").textContent = preguntaActual.opciones[0];
+document.getElementById("op2").textContent = preguntaActual.opciones[1];
+document.getElementById("op3").textContent = preguntaActual.opciones[2];
+
+document.getElementById("op1").className="opcion";
+document.getElementById("op2").className="opcion";
+document.getElementById("op3").className="opcion";
+
+document.getElementById("mensajePregunta").textContent="";
+}
+
+function responder(numero){
+
+const botones = [
+document.getElementById("op1"),
+document.getElementById("op2"),
+document.getElementById("op3")
+];
+
+if(numero === preguntaActual.correcta){
+
+botones[numero].classList.add("correcto");
+
+document.getElementById("mensajePregunta").textContent="✅ ¡Correcto!";
+
+sumar(10);
+
+}else{
+
+botones[numero].classList.add("incorrecto");
+
+document.getElementById("mensajePregunta").textContent="❌ Incorrecto";
+
+}
+
+}
+
+const frases = [
+
+"LA IDENTIDAD DIGITAL ES IMPORTANTE",
+"EL CIFRADO PROTEGE INFORMACION",
+"LA HUELLA DIGITAL DEJA RASTRO",
+"UNA CONTRASENA SEGURA ES IMPORTANTE",
+"NO TODO EN INTERNET ES PRIVADO"
+
+];
+
+let fraseActual = "";
+let letrasAdivinadas = [];
+
+function nuevaFrase(){
+
+fraseActual = frases[Math.floor(Math.random()*frases.length)];
+
+letrasAdivinadas=[];
+
+document.getElementById("mensaje").textContent="";
+
+crearTeclado();
+
+mostrarFrase();
+
+}
+
+function mostrarFrase(){
+
+const contenedor = document.getElementById("frase");
+
+contenedor.innerHTML="";
+
+for(let letra of fraseActual){
+
+if(letra===" "){
+
+const espacio = document.createElement("div");
+
+espacio.className="espacio";
+
+contenedor.appendChild(espacio);
+
+}else{
+
+const casilla = document.createElement("div");
+
+casilla.className="letra";
+
+if(letrasAdivinadas.includes(letra)){
+
+casilla.textContent=letra;
+
+}else{
+
+casilla.textContent="";
+
+}
+
+contenedor.appendChild(casilla);
+
+}
+
+}
+
+comprobarCompleta();
+
+}
+
+function crearTeclado(){
+
+const letras="ABCDEFGHIJKLMNÑOPQRSTUVWXYZ";
+
+const teclado=document.getElementById("teclado");
+
+teclado.innerHTML="";
+
+for(let letra of letras){
+
+const boton=document.createElement("button");
+
+boton.textContent=letra;
+
+boton.onclick=function(){
+
+probarLetra(letra,boton);
+
+};
+
+teclado.appendChild(boton);
+
+}
+
+}
+
+function probarLetra(letra,boton){
+
+boton.disabled=true;
+
+if(fraseActual.includes(letra)){
+
+boton.classList.add("correcto");
+
+letrasAdivinadas.push(letra);
+
+sumar(5);
+
+document.getElementById("mensaje").textContent="✅ Letra correcta";
+
+}else{
+
+boton.classList.add("incorrecto");
+
+document.getElementById("mensaje").textContent="❌ Esa letra no aparece";
+
+}
+
+mostrarFrase();
+
+}
+
+function comprobarCompleta(){
+
+let completa=true;
+
+for(let letra of fraseActual){
+
+if(letra!==" " && !letrasAdivinadas.includes(letra)){
+
+completa=false;
+
+}
+
+}
+
+if(completa){
+
+document.getElementById("mensaje").textContent="🎉 ¡Frase completada!";
+
+sumar(20);
+
+}
+
+}
+
+function descargar(){
+
+let nombre=document.getElementById("nombre").value.trim();
+
+if(nombre===""){
+
+nombre="alumno";
+
+}
+
+const contenido = `
+MISIÓN IDENTIDAD DIGITAL
+
+Alumno/a: ${nombre}
+
+Puntos obtenidos: ${puntos}
+
+1. ¿Qué significa DNI digital?
+${document.getElementById("p1").value}
+
+2. ¿Qué es una firma digital?
+${document.getElementById("p2").value}
+
+3. Aplicación que use cifrado:
+${document.getElementById("p3").value}
+
+4. ¿Qué es una contraseña segura?
+${document.getElementById("p4").value}
+`;
+
+const archivo = new Blob([contenido], {type:"text/plain;charset=utf-8"});
+
+const enlace = document.createElement("a");
+
+enlace.href = URL.createObjectURL(archivo);
+
+enlace.download = "identidad_digital_" + nombre.replaceAll(" ","_") + ".txt";
+
+enlace.click();
+
+URL.revokeObjectURL(enlace.href);
+
+}
+
+nuevaPregunta();
+nuevaFrase();
+
+</script>
+
+</body>
+</html>
